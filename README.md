@@ -3,13 +3,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:D4AF37&height=180&section=header&text=Emmanuel%20Chuma&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer&descAlignY=58&descSize=16" width="100%" alt="EC Prime — Software Developer" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=650&lines=Building+Reeltrack+%F0%9F%8E%AC;React+%2B+Spring+Boot+%2B+PostgreSQL;Documenting+Football+%F0%9F%9A%A9+Footy+Brilliance;Consistent+Inputs.+Patient+Outputs." alt="Building Reeltrack; React, Spring Boot and PostgreSQL; documenting football; consistent inputs, patient outputs." />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=650&lines=Building+Sovereign" alt="Building Sovereign" />
 </a>
 
 <br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/emmanuel-chuma-230287296/)
-[![YouTube](https://img.shields.io/badge/Footy%20Brilliance-000000?style=for-the-badge&logo=youtube&logoColor=D4AF37)](https://youtube.com/@FootyBrilliance)
+
 
 </div>
 
