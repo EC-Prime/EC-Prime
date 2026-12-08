@@ -19,12 +19,6 @@
 
 I'm a developer who loves building **end-to-end systems**, especially to solve problems I've run into myself. I'm always learning new skills and focusing on the **Java ecosystem** as I work toward becoming a fully fledged full-stack developer. Away from code, I'm a football obsessive and a gamer—occasionally... depending on who you ask.
 
-## 🎓 Coursework & Certifications
-
-| Program | Institution | Focus |
-|:--|:--|:--|
-| [Responsive Web Design](https://freecodecamp.org/certification/emmanuelchuma/responsive-web-design-v9) | freeCodeCamp | HTML · CSS · Responsive Layout · 300 hrs |
-| System Development NQF 5 | Gauteng City College | Java · AI Fundamentals · System Analysis & Design · MySQL · JavaScript |
 
 ## 🛠️ Tech Stack
 
