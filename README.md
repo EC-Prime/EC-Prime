@@ -9,15 +9,21 @@
 <br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/emmanuel-chuma-230287296/)
-
-
 </div>
 
----
+
 
 ## About Me
 
-I'm a developer who loves building **end-to-end systems**, especially to solve problems I've run into myself. I'm always learning new skills and focusing on the **Java ecosystem** as I work toward becoming a fully fledged full-stack developer. Away from code, I'm a football obsessive and a gamer—occasionally... depending on who you ask.
+I'm a developer who loves building **end-to-end systems**, especially to solve problems I've run into myself. I'm always learning new skills and focusing on the **JS ecosystem** as I work toward becoming a fully fledged full-stack developer.
+
+## Currently Building
+
+<b>Sovereign</b> — Co-founder & builder. A self-hosted, read-only security compliance scanner that detects GitHub shadow access exposures and generates POPIA Section 19 audit dossiers.<br>
+<br>
+<b>InnovTech Foundation</b> — Developer. Designing the Next.js public web presence, Virtual Innovation Hub student portal, and Microsoft Azure cloud infrastructure.
+
+
 
 
 ## 🛠️ Tech Stack
@@ -36,13 +42,11 @@ I'm a developer who loves building **end-to-end systems**, especially to solve p
 
 **Frameworks & Tools**
 
-<img height="42" src="https://custom-icon-badges.demolab.com/badge/Spring_Boot-000000?style=for-the-badge&logo=springboot&logoColor=D4AF37" alt="Spring Boot" />
 <img height="42" src="https://custom-icon-badges.demolab.com/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=D4AF37" alt="PostgreSQL" />
 <img height="42" src="https://custom-icon-badges.demolab.com/badge/Git-000000?style=for-the-badge&logo=git&logoColor=D4AF37" alt="Git" />
 <img height="42" src="https://custom-icon-badges.demolab.com/badge/VS_Code-000000?style=for-the-badge&logo=vscode&logoColor=D4AF37" alt="VS Code" />
 <br>
-<img height="42" src="https://custom-icon-badges.demolab.com/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=D4AF37" alt="IntelliJ IDEA" />
-<img height="42" src="https://custom-icon-badges.demolab.com/badge/Obsidian-000000?style=for-the-badge&logo=obsidian&logoColor=D4AF37" alt="Obsidian" />
+
 <img height="42" src="https://custom-icon-badges.demolab.com/badge/Postman-000000?style=for-the-badge&logo=postman&logoColor=D4AF37" alt="Postman" />
 <img height="42" src="https://custom-icon-badges.demolab.com/badge/MySQL_Workbench-000000?style=for-the-badge&logo=mysql&logoColor=D4AF37" alt="MySQL Workbench" />
 
