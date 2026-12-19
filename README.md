@@ -8,7 +8,6 @@
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/emmanuel-chuma-230287296/)
 </div>
 
 
